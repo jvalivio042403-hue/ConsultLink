@@ -11,17 +11,26 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.ConsultLink">
+
         <activity
-            android:name=".MainActivity"
+            android:name=".ui.auth.LoginActivity"
             android:exported="true"
-            android:theme="@style/Theme.ConsultLink"
-            android:windowSoftInputMode="adjustResize">
+            android:theme="@style/Theme.ConsultLink">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity android:name=".ui.auth.RegisterActivity" android:exported="false" />
+        <activity android:name=".ui.student.StudentHomeActivity" android:exported="false" />
+        <activity android:name=".ui.student.BookSlotActivity" android:exported="false" />
+        <activity android:name=".ui.student.MyConsultationsActivity" android:exported="false" />
+        <activity android:name=".ui.student.AlertsActivity" android:exported="false" />
+        <activity android:name=".ui.faculty.FacultyHomeActivity" android:exported="false" />
+        <activity android:name=".ui.faculty.SetAvailabilityActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminHomeActivity" android:exported="false" />
+
     </application>
 
 </manifest>

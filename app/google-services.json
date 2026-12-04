@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "7838082212",
+    "project_id": "consultlink-8a6ba",
+    "storage_bucket": "consultlink-8a6ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:7838082212:android:88239e31099cacde00b231",
+        "android_client_info": {
+          "package_name": "com.example.consultlink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPdjWzGwe1ZOpvAGIswu5b0u4ZZmcG66o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
